@@ -1,501 +1,501 @@
 order_id,order_date,product_id,product_name,category,quantity,unit_price,cost_of_goods,refunded
-O0001,2026-02-07,P008,Flex Training Socks,Apparel,1,18.0,14.8,no
-O0002,2025-12-24,P005,Everyday Backpack,Bags,5,74.0,31.0,no
-O0003,2026-01-24,P008,Flex Training Socks,Apparel,1,18.0,14.8,no
-O0004,2026-03-04,P005,Everyday Backpack,Bags,1,74.0,31.0,no
-O0005,2025-12-23,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
-O0006,2025-12-29,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
-O0007,2025-12-08,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0008,2025-12-21,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
-O0009,2026-01-04,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
-O0010,2026-02-01,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
-O0011,2026-02-06,P009,Commuter Laptop Sleeve,Bags,4,34.0,28.2,no
-O0012,2026-02-16,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0013,2026-02-22,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
-O0014,2026-01-05,P008,Flex Training Socks,Apparel,3,18.0,14.8,no
-O0015,2026-01-29,P006,Wave Bluetooth Earbuds,Electronics,3,89.0,42.0,no
-O0016,2026-01-13,P006,Wave Bluetooth Earbuds,Electronics,1,89.0,42.0,no
-O0017,2026-03-02,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
-O0018,2026-02-20,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
-O0019,2025-12-14,P001,Aurora Hoodie,Apparel,4,59.99,24.0,yes
-O0020,2026-02-08,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,no
-O0021,2025-12-07,P009,Commuter Laptop Sleeve,Bags,1,34.0,28.2,no
-O0022,2025-12-28,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
-O0023,2026-02-25,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,no
-O0024,2026-02-25,P005,Everyday Backpack,Bags,4,74.0,31.0,no
-O0025,2026-02-26,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
-O0026,2026-03-05,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0027,2026-02-22,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
-O0028,2026-02-02,P002,Summit Water Bottle,Accessories,5,19.99,7.5,yes
-O0029,2026-01-04,P006,Wave Bluetooth Earbuds,Electronics,2,89.0,42.0,no
-O0030,2025-12-20,P005,Everyday Backpack,Bags,2,74.0,31.0,no
-O0031,2025-12-24,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
-O0032,2026-01-05,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
-O0033,2026-02-11,P008,Flex Training Socks,Apparel,5,18.0,14.8,no
-O0034,2025-12-06,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
-O0035,2026-01-14,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
-O0036,2026-01-02,P002,Summit Water Bottle,Accessories,2,19.99,7.5,yes
-O0037,2026-01-04,P009,Commuter Laptop Sleeve,Bags,5,34.0,28.2,no
-O0038,2026-02-26,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
-O0039,2026-01-17,P002,Summit Water Bottle,Accessories,4,19.99,7.5,yes
-O0040,2026-01-05,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
-O0041,2026-01-01,P005,Everyday Backpack,Bags,2,74.0,31.0,no
-O0042,2026-01-14,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
-O0043,2026-02-09,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
-O0044,2026-02-21,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
-O0045,2025-12-26,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0046,2026-01-04,P008,Flex Training Socks,Apparel,5,18.0,14.8,no
-O0047,2025-12-29,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0048,2025-12-25,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
-O0049,2026-01-01,P005,Everyday Backpack,Bags,1,74.0,31.0,no
-O0050,2026-02-27,P005,Everyday Backpack,Bags,5,74.0,31.0,yes
-O0051,2026-01-23,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
-O0052,2025-12-21,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
-O0053,2026-02-08,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
-O0054,2025-12-22,P005,Everyday Backpack,Bags,3,74.0,31.0,no
-O0055,2026-01-06,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
-O0056,2026-02-20,P006,Wave Bluetooth Earbuds,Electronics,1,89.0,42.0,no
-O0057,2026-01-20,P005,Everyday Backpack,Bags,4,74.0,31.0,no
-O0058,2026-01-14,P002,Summit Water Bottle,Accessories,4,19.99,7.5,yes
-O0059,2026-02-18,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0060,2025-12-18,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
-O0061,2025-12-30,P005,Everyday Backpack,Bags,5,74.0,31.0,no
-O0062,2026-03-05,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
-O0063,2026-01-08,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
-O0064,2025-12-29,P006,Wave Bluetooth Earbuds,Electronics,2,89.0,42.0,yes
-O0065,2026-02-11,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
-O0066,2026-01-31,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
-O0067,2026-02-23,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
-O0068,2026-01-18,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
-O0069,2026-01-26,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0070,2025-12-14,P005,Everyday Backpack,Bags,4,74.0,31.0,no
-O0071,2026-02-04,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
-O0072,2026-01-16,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0073,2026-02-24,P004,Core Yoga Mat,Fitness,1,39.5,16.25,no
-O0074,2026-02-17,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
-O0075,2026-02-15,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
-O0076,2025-12-19,P008,Flex Training Socks,Apparel,2,18.0,14.8,no
-O0077,2026-02-25,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
-O0078,2026-01-15,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0079,2026-01-24,P008,Flex Training Socks,Apparel,5,18.0,14.8,no
-O0080,2026-01-16,P002,Summit Water Bottle,Accessories,4,19.99,7.5,yes
-O0081,2026-01-26,P001,Aurora Hoodie,Apparel,2,59.99,24.0,yes
-O0082,2025-12-28,P009,Commuter Laptop Sleeve,Bags,5,34.0,28.2,no
-O0083,2026-02-07,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0084,2026-03-02,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
-O0085,2026-01-14,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0086,2025-12-13,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0087,2026-01-24,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
-O0088,2026-01-13,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
-O0089,2026-01-01,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
-O0090,2026-03-03,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,yes
-O0091,2026-03-05,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
-O0092,2026-01-12,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
-O0093,2026-01-07,P003,Trail Running Shoes,Footwear,5,119.0,58.0,yes
-O0094,2026-03-01,P007,Lite Running Cap,Accessories,1,25.0,21.25,yes
-O0095,2025-12-13,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
-O0096,2026-02-19,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
-O0097,2026-02-02,P004,Core Yoga Mat,Fitness,1,39.5,16.25,no
-O0098,2026-02-13,P005,Everyday Backpack,Bags,2,74.0,31.0,no
-O0099,2026-02-24,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
-O0100,2026-03-03,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
-O0101,2025-12-23,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
-O0102,2025-12-06,P006,Wave Bluetooth Earbuds,Electronics,1,89.0,42.0,no
-O0103,2026-02-01,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0104,2026-01-03,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
-O0105,2026-02-14,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
-O0106,2026-03-05,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
-O0107,2026-01-18,P009,Commuter Laptop Sleeve,Bags,4,34.0,28.2,yes
-O0108,2026-01-05,P006,Wave Bluetooth Earbuds,Electronics,1,89.0,42.0,no
-O0109,2026-02-18,P001,Aurora Hoodie,Apparel,5,59.99,24.0,yes
-O0110,2026-01-08,P002,Summit Water Bottle,Accessories,4,19.99,7.5,yes
-O0111,2026-01-02,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
-O0112,2026-01-28,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0113,2025-12-29,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
-O0114,2025-12-09,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
-O0115,2026-01-29,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
-O0116,2026-01-08,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0117,2025-12-15,P008,Flex Training Socks,Apparel,4,18.0,14.8,yes
-O0118,2026-01-04,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
-O0119,2026-01-08,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
-O0120,2026-01-27,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
-O0121,2025-12-21,P009,Commuter Laptop Sleeve,Bags,5,34.0,28.2,no
-O0122,2026-01-03,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,no
-O0123,2026-02-17,P003,Trail Running Shoes,Footwear,2,119.0,58.0,yes
-O0124,2026-02-16,P009,Commuter Laptop Sleeve,Bags,2,34.0,28.2,no
-O0125,2026-02-13,P001,Aurora Hoodie,Apparel,5,59.99,24.0,yes
-O0126,2026-02-01,P002,Summit Water Bottle,Accessories,3,19.99,7.5,yes
-O0127,2025-12-31,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
-O0128,2026-01-21,P005,Everyday Backpack,Bags,5,74.0,31.0,no
-O0129,2026-01-23,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
-O0130,2025-12-05,P006,Wave Bluetooth Earbuds,Electronics,2,89.0,42.0,yes
-O0131,2026-02-09,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
-O0132,2026-03-03,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
-O0133,2026-02-17,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
-O0134,2025-12-06,P009,Commuter Laptop Sleeve,Bags,3,34.0,28.2,no
-O0135,2026-01-17,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
-O0136,2025-12-26,P008,Flex Training Socks,Apparel,3,18.0,14.8,no
-O0137,2026-02-16,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
-O0138,2025-12-19,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
-O0139,2025-12-14,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
-O0140,2026-02-01,P005,Everyday Backpack,Bags,1,74.0,31.0,no
-O0141,2026-02-03,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
-O0142,2026-01-31,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0143,2026-02-24,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
-O0144,2026-02-08,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0145,2026-01-03,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
-O0146,2025-12-10,P005,Everyday Backpack,Bags,3,74.0,31.0,no
-O0147,2025-12-05,P005,Everyday Backpack,Bags,4,74.0,31.0,no
-O0148,2026-01-13,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
-O0149,2026-02-20,P009,Commuter Laptop Sleeve,Bags,3,34.0,28.2,no
-O0150,2026-01-31,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
-O0151,2026-01-02,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0152,2026-01-06,P011,Titanium Camp Mug,Accessories,3,49.0,22.0,no
-O0153,2025-12-28,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
-O0154,2026-01-09,P009,Commuter Laptop Sleeve,Bags,2,34.0,28.2,no
-O0155,2026-01-10,P007,Lite Running Cap,Accessories,2,25.0,21.25,no
-O0156,2026-02-26,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0157,2026-01-20,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
-O0158,2026-01-15,P005,Everyday Backpack,Bags,1,74.0,31.0,no
-O0159,2026-01-16,P005,Everyday Backpack,Bags,3,74.0,31.0,no
-O0160,2026-02-08,P009,Commuter Laptop Sleeve,Bags,2,34.0,28.2,no
-O0161,2025-12-22,P008,Flex Training Socks,Apparel,3,18.0,14.8,no
-O0162,2026-01-05,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
-O0163,2026-01-25,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
-O0164,2026-01-15,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
-O0165,2026-01-02,P001,Aurora Hoodie,Apparel,2,59.99,24.0,yes
-O0166,2025-12-25,P004,Core Yoga Mat,Fitness,1,39.5,16.25,yes
-O0167,2025-12-27,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
-O0168,2026-01-03,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
-O0169,2025-12-23,P001,Aurora Hoodie,Apparel,3,59.99,24.0,yes
-O0170,2026-01-09,P001,Aurora Hoodie,Apparel,2,59.99,24.0,yes
-O0171,2025-12-22,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
-O0172,2026-01-22,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
-O0173,2025-12-15,P004,Core Yoga Mat,Fitness,2,39.5,16.25,no
-O0174,2026-02-25,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
-O0175,2025-12-19,P008,Flex Training Socks,Apparel,4,18.0,14.8,no
-O0176,2026-01-21,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
-O0177,2025-12-07,P008,Flex Training Socks,Apparel,3,18.0,14.8,yes
-O0178,2025-12-08,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
-O0179,2026-01-15,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
-O0180,2026-01-23,P006,Wave Bluetooth Earbuds,Electronics,1,89.0,42.0,no
-O0181,2026-01-07,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0182,2025-12-29,P006,Wave Bluetooth Earbuds,Electronics,2,89.0,42.0,no
-O0183,2025-12-14,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
-O0184,2025-12-19,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
-O0185,2025-12-29,P005,Everyday Backpack,Bags,3,74.0,31.0,no
-O0186,2026-03-02,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
-O0187,2026-02-27,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
-O0188,2026-01-17,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
-O0189,2026-01-10,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
-O0190,2026-01-19,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0191,2025-12-09,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
-O0192,2026-02-01,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
-O0193,2026-02-17,P005,Everyday Backpack,Bags,1,74.0,31.0,yes
-O0194,2026-01-02,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
-O0195,2026-02-07,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
-O0196,2026-02-01,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
-O0197,2026-02-05,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
-O0198,2025-12-25,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
-O0199,2026-02-06,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
-O0200,2026-02-27,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
-O0201,2026-02-19,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
-O0202,2025-12-11,P004,Core Yoga Mat,Fitness,2,39.5,16.25,yes
-O0203,2026-01-10,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
-O0204,2025-12-23,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
-O0205,2025-12-06,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
-O0206,2026-01-21,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0207,2026-01-14,P008,Flex Training Socks,Apparel,2,18.0,14.8,no
-O0208,2026-01-09,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
-O0209,2026-01-21,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
-O0210,2026-02-08,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
-O0211,2025-12-20,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
-O0212,2026-02-09,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
-O0213,2026-02-21,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
-O0214,2025-12-15,P003,Trail Running Shoes,Footwear,5,119.0,58.0,yes
-O0215,2026-02-18,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
-O0216,2025-12-31,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,yes
-O0217,2026-02-01,P009,Commuter Laptop Sleeve,Bags,4,34.0,28.2,no
-O0218,2026-01-10,P003,Trail Running Shoes,Footwear,3,119.0,58.0,yes
-O0219,2025-12-28,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
-O0220,2026-01-28,P006,Wave Bluetooth Earbuds,Electronics,3,89.0,42.0,no
-O0221,2025-12-30,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
-O0222,2026-02-13,P008,Flex Training Socks,Apparel,4,18.0,14.8,no
-O0223,2026-02-16,P005,Everyday Backpack,Bags,1,74.0,31.0,no
-O0224,2026-01-16,P009,Commuter Laptop Sleeve,Bags,3,34.0,28.2,no
-O0225,2026-01-10,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
-O0226,2026-01-29,P001,Aurora Hoodie,Apparel,1,59.99,24.0,yes
-O0227,2026-01-21,P005,Everyday Backpack,Bags,5,74.0,31.0,no
-O0228,2026-02-26,P002,Summit Water Bottle,Accessories,2,19.99,7.5,yes
-O0229,2026-01-09,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
-O0230,2025-12-18,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
-O0231,2026-01-30,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
-O0232,2026-02-01,P003,Trail Running Shoes,Footwear,5,119.0,58.0,yes
-O0233,2025-12-26,P005,Everyday Backpack,Bags,2,74.0,31.0,no
-O0234,2025-12-14,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
-O0235,2026-01-02,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
-O0236,2025-12-11,P005,Everyday Backpack,Bags,2,74.0,31.0,no
-O0237,2025-12-24,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
-O0238,2025-12-17,P005,Everyday Backpack,Bags,4,74.0,31.0,no
-O0239,2025-12-14,P001,Aurora Hoodie,Apparel,4,59.99,24.0,yes
-O0240,2026-02-27,P001,Aurora Hoodie,Apparel,5,59.99,24.0,yes
-O0241,2025-12-08,P007,Lite Running Cap,Accessories,2,25.0,21.25,no
-O0242,2026-01-21,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0243,2026-02-24,P008,Flex Training Socks,Apparel,2,18.0,14.8,no
-O0244,2026-02-21,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
-O0245,2026-02-22,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
-O0246,2026-01-22,P004,Core Yoga Mat,Fitness,2,39.5,16.25,no
-O0247,2025-12-21,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
-O0248,2025-12-06,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
-O0249,2026-01-19,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
-O0250,2025-12-11,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
-O0251,2026-02-19,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
-O0252,2025-12-18,P004,Core Yoga Mat,Fitness,2,39.5,16.25,no
-O0253,2026-02-11,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
-O0254,2026-02-20,P009,Commuter Laptop Sleeve,Bags,5,34.0,28.2,no
-O0255,2025-12-30,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
-O0256,2026-01-25,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0257,2026-01-25,P009,Commuter Laptop Sleeve,Bags,2,34.0,28.2,no
-O0258,2026-01-02,P007,Lite Running Cap,Accessories,2,25.0,21.25,no
-O0259,2026-01-27,P006,Wave Bluetooth Earbuds,Electronics,1,89.0,42.0,no
-O0260,2026-02-18,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
-O0261,2026-02-09,P004,Core Yoga Mat,Fitness,5,39.5,16.25,yes
-O0262,2026-02-25,P003,Trail Running Shoes,Footwear,3,119.0,58.0,yes
-O0263,2026-01-19,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0264,2026-02-28,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
-O0265,2026-01-05,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0266,2026-02-02,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
-O0267,2026-01-29,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
-O0268,2026-02-05,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0269,2025-12-07,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0270,2026-02-28,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
-O0271,2026-02-13,P006,Wave Bluetooth Earbuds,Electronics,3,89.0,42.0,no
-O0272,2026-01-02,P008,Flex Training Socks,Apparel,1,18.0,14.8,yes
-O0273,2026-01-25,P011,Titanium Camp Mug,Accessories,5,49.0,22.0,no
-O0274,2026-02-24,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
-O0275,2025-12-09,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
-O0276,2026-03-04,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
-O0277,2026-02-25,P009,Commuter Laptop Sleeve,Bags,5,34.0,28.2,yes
-O0278,2026-02-15,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
-O0279,2025-12-25,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0280,2026-03-01,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
-O0281,2026-01-20,P005,Everyday Backpack,Bags,2,74.0,31.0,no
-O0282,2026-01-25,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
-O0283,2025-12-24,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
-O0284,2026-03-02,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
-O0285,2025-12-18,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
-O0286,2026-01-31,P009,Commuter Laptop Sleeve,Bags,4,34.0,28.2,no
-O0287,2025-12-08,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
-O0288,2026-01-09,P005,Everyday Backpack,Bags,3,74.0,31.0,no
-O0289,2026-01-09,P004,Core Yoga Mat,Fitness,5,39.5,16.25,yes
-O0290,2026-01-04,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,yes
-O0291,2026-01-08,P001,Aurora Hoodie,Apparel,5,59.99,24.0,yes
-O0292,2026-01-23,P005,Everyday Backpack,Bags,5,74.0,31.0,yes
-O0293,2026-02-28,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
-O0294,2026-01-13,P004,Core Yoga Mat,Fitness,2,39.5,16.25,no
-O0295,2026-02-09,P006,Wave Bluetooth Earbuds,Electronics,3,89.0,42.0,no
-O0296,2026-02-13,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
-O0297,2026-01-26,P008,Flex Training Socks,Apparel,1,18.0,14.8,yes
-O0298,2025-12-18,P006,Wave Bluetooth Earbuds,Electronics,1,89.0,42.0,yes
-O0299,2026-02-20,P005,Everyday Backpack,Bags,5,74.0,31.0,no
-O0300,2026-02-28,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
-O0301,2026-02-23,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
-O0302,2026-01-06,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
-O0303,2025-12-16,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
-O0304,2025-12-19,P009,Commuter Laptop Sleeve,Bags,3,34.0,28.2,no
-O0305,2025-12-28,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
-O0306,2026-02-20,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
-O0307,2026-02-19,P008,Flex Training Socks,Apparel,3,18.0,14.8,no
-O0308,2026-01-21,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0309,2026-02-24,P001,Aurora Hoodie,Apparel,1,59.99,24.0,yes
-O0310,2026-02-15,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
-O0311,2026-02-27,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
-O0312,2026-03-01,P005,Everyday Backpack,Bags,1,74.0,31.0,no
-O0313,2026-02-28,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
-O0314,2025-12-18,P007,Lite Running Cap,Accessories,5,25.0,21.25,no
-O0315,2026-02-09,P006,Wave Bluetooth Earbuds,Electronics,2,89.0,42.0,no
-O0316,2025-12-26,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0317,2026-02-11,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
-O0318,2026-01-25,P005,Everyday Backpack,Bags,3,74.0,31.0,no
-O0319,2026-02-11,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
-O0320,2026-01-26,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
-O0321,2026-01-16,P008,Flex Training Socks,Apparel,1,18.0,14.8,no
-O0322,2026-02-11,P009,Commuter Laptop Sleeve,Bags,2,34.0,28.2,no
-O0323,2026-01-22,P007,Lite Running Cap,Accessories,5,25.0,21.25,no
-O0324,2026-01-29,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
-O0325,2026-03-01,P011,Titanium Camp Mug,Accessories,5,49.0,22.0,yes
-O0326,2026-02-17,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
-O0327,2026-01-15,P005,Everyday Backpack,Bags,4,74.0,31.0,no
-O0328,2025-12-11,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0329,2025-12-23,P004,Core Yoga Mat,Fitness,2,39.5,16.25,yes
-O0330,2025-12-23,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
-O0331,2026-01-07,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0332,2025-12-08,P008,Flex Training Socks,Apparel,1,18.0,14.8,no
-O0333,2025-12-28,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
-O0334,2026-02-10,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
-O0335,2026-01-07,P008,Flex Training Socks,Apparel,1,18.0,14.8,yes
-O0336,2025-12-07,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
-O0337,2026-01-28,P011,Titanium Camp Mug,Accessories,1,49.0,22.0,no
-O0338,2026-01-05,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
-O0339,2026-03-03,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
-O0340,2026-02-28,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
-O0341,2026-02-01,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0342,2025-12-29,P004,Core Yoga Mat,Fitness,1,39.5,16.25,no
-O0343,2026-03-05,P009,Commuter Laptop Sleeve,Bags,3,34.0,28.2,no
-O0344,2026-01-28,P002,Summit Water Bottle,Accessories,5,19.99,7.5,yes
-O0345,2026-01-25,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0346,2025-12-25,P009,Commuter Laptop Sleeve,Bags,1,34.0,28.2,yes
-O0347,2025-12-31,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
-O0348,2026-02-16,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
-O0349,2026-01-25,P004,Core Yoga Mat,Fitness,2,39.5,16.25,no
-O0350,2025-12-08,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
-O0351,2025-12-07,P003,Trail Running Shoes,Footwear,2,119.0,58.0,yes
-O0352,2026-01-22,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
-O0353,2025-12-30,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0354,2026-03-01,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0355,2026-02-25,P001,Aurora Hoodie,Apparel,4,59.99,24.0,yes
-O0356,2026-01-24,P005,Everyday Backpack,Bags,1,74.0,31.0,yes
-O0357,2026-02-10,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
-O0358,2026-01-16,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
-O0359,2026-01-19,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
-O0360,2026-02-14,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0361,2025-12-17,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0362,2026-01-01,P009,Commuter Laptop Sleeve,Bags,3,34.0,28.2,no
-O0363,2025-12-21,P009,Commuter Laptop Sleeve,Bags,3,34.0,28.2,no
-O0364,2026-02-03,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
-O0365,2026-01-07,P005,Everyday Backpack,Bags,4,74.0,31.0,no
-O0366,2025-12-28,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0367,2026-01-20,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0368,2025-12-13,P008,Flex Training Socks,Apparel,2,18.0,14.8,no
-O0369,2026-01-11,P002,Summit Water Bottle,Accessories,2,19.99,7.5,yes
-O0370,2026-01-02,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0371,2026-01-07,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
-O0372,2025-12-20,P001,Aurora Hoodie,Apparel,1,59.99,24.0,yes
-O0373,2025-12-08,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
-O0374,2026-01-25,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
-O0375,2025-12-16,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
-O0376,2025-12-31,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0377,2026-01-14,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0378,2026-02-25,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
-O0379,2026-02-27,P006,Wave Bluetooth Earbuds,Electronics,2,89.0,42.0,no
-O0380,2026-02-19,P004,Core Yoga Mat,Fitness,1,39.5,16.25,no
-O0381,2025-12-24,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
-O0382,2026-01-22,P003,Trail Running Shoes,Footwear,5,119.0,58.0,yes
-O0383,2026-01-28,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
-O0384,2025-12-19,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
-O0385,2026-02-01,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
-O0386,2026-01-21,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
-O0387,2026-01-20,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
-O0388,2025-12-25,P006,Wave Bluetooth Earbuds,Electronics,2,89.0,42.0,no
-O0389,2026-01-05,P002,Summit Water Bottle,Accessories,2,19.99,7.5,yes
-O0390,2026-03-04,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0391,2026-01-15,P008,Flex Training Socks,Apparel,3,18.0,14.8,no
-O0392,2026-01-10,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
-O0393,2026-01-19,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0394,2026-01-01,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,no
-O0395,2025-12-21,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0396,2026-03-02,P005,Everyday Backpack,Bags,1,74.0,31.0,no
-O0397,2025-12-27,P007,Lite Running Cap,Accessories,5,25.0,21.25,yes
-O0398,2026-02-27,P007,Lite Running Cap,Accessories,5,25.0,21.25,no
-O0399,2026-01-23,P008,Flex Training Socks,Apparel,1,18.0,14.8,no
-O0400,2025-12-27,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
-O0401,2026-02-01,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
-O0402,2025-12-07,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0403,2025-12-15,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
-O0404,2026-03-01,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
-O0405,2025-12-23,P004,Core Yoga Mat,Fitness,3,39.5,16.25,yes
-O0406,2026-01-17,P003,Trail Running Shoes,Footwear,2,119.0,58.0,yes
-O0407,2025-12-30,P005,Everyday Backpack,Bags,5,74.0,31.0,no
-O0408,2025-12-07,P003,Trail Running Shoes,Footwear,5,119.0,58.0,yes
-O0409,2026-01-23,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
-O0410,2026-02-10,P004,Core Yoga Mat,Fitness,2,39.5,16.25,no
-O0411,2026-01-22,P005,Everyday Backpack,Bags,2,74.0,31.0,no
-O0412,2026-03-02,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0413,2026-01-01,P005,Everyday Backpack,Bags,1,74.0,31.0,no
-O0414,2026-01-29,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0415,2025-12-09,P007,Lite Running Cap,Accessories,2,25.0,21.25,no
-O0416,2026-03-03,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,yes
-O0417,2026-02-24,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
-O0418,2025-12-13,P001,Aurora Hoodie,Apparel,4,59.99,24.0,yes
-O0419,2026-01-17,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
-O0420,2026-02-05,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
-O0421,2025-12-12,P001,Aurora Hoodie,Apparel,1,59.99,24.0,yes
-O0422,2025-12-19,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
-O0423,2026-01-09,P005,Everyday Backpack,Bags,2,74.0,31.0,no
-O0424,2025-12-29,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0425,2025-12-31,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
-O0426,2026-02-21,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
-O0427,2026-01-04,P009,Commuter Laptop Sleeve,Bags,1,34.0,28.2,no
-O0428,2026-01-25,P005,Everyday Backpack,Bags,4,74.0,31.0,no
-O0429,2025-12-31,P005,Everyday Backpack,Bags,4,74.0,31.0,no
-O0430,2026-02-05,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
-O0431,2025-12-11,P007,Lite Running Cap,Accessories,2,25.0,21.25,yes
-O0432,2025-12-05,P004,Core Yoga Mat,Fitness,2,39.5,16.25,no
-O0433,2026-02-10,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
-O0434,2026-01-18,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
-O0435,2026-03-02,P007,Lite Running Cap,Accessories,3,25.0,21.25,yes
-O0436,2025-12-07,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
-O0437,2026-01-31,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0438,2026-01-02,P005,Everyday Backpack,Bags,5,74.0,31.0,no
-O0439,2026-01-15,P004,Core Yoga Mat,Fitness,2,39.5,16.25,no
-O0440,2026-01-20,P009,Commuter Laptop Sleeve,Bags,5,34.0,28.2,no
-O0441,2026-02-10,P009,Commuter Laptop Sleeve,Bags,2,34.0,28.2,no
-O0442,2026-02-06,P008,Flex Training Socks,Apparel,1,18.0,14.8,no
-O0443,2026-02-21,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
-O0444,2025-12-13,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
-O0445,2026-01-25,P008,Flex Training Socks,Apparel,4,18.0,14.8,no
-O0446,2025-12-26,P006,Wave Bluetooth Earbuds,Electronics,3,89.0,42.0,no
-O0447,2026-01-06,P005,Everyday Backpack,Bags,5,74.0,31.0,no
-O0448,2025-12-19,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
-O0449,2026-01-25,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0450,2025-12-12,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
-O0451,2026-02-20,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0452,2026-02-04,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
-O0453,2025-12-17,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
-O0454,2026-01-22,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
-O0455,2026-01-23,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
-O0456,2025-12-28,P008,Flex Training Socks,Apparel,5,18.0,14.8,yes
-O0457,2026-01-26,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
-O0458,2026-01-30,P008,Flex Training Socks,Apparel,4,18.0,14.8,no
-O0459,2026-01-05,P006,Wave Bluetooth Earbuds,Electronics,2,89.0,42.0,no
-O0460,2026-01-04,P009,Commuter Laptop Sleeve,Bags,4,34.0,28.2,no
-O0461,2026-01-30,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
-O0462,2026-02-15,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
-O0463,2026-01-15,P003,Trail Running Shoes,Footwear,5,119.0,58.0,yes
-O0464,2025-12-05,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
-O0465,2025-12-13,P005,Everyday Backpack,Bags,5,74.0,31.0,no
-O0466,2026-02-16,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
-O0467,2026-01-05,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
-O0468,2026-01-26,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
-O0469,2026-01-05,P009,Commuter Laptop Sleeve,Bags,2,34.0,28.2,no
-O0470,2025-12-29,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0471,2026-02-08,P004,Core Yoga Mat,Fitness,3,39.5,16.25,yes
-O0472,2026-01-25,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
-O0473,2025-12-18,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0474,2025-12-10,P009,Commuter Laptop Sleeve,Bags,1,34.0,28.2,yes
-O0475,2026-01-16,P005,Everyday Backpack,Bags,1,74.0,31.0,no
-O0476,2025-12-24,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
-O0477,2026-01-31,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
-O0478,2026-01-12,P001,Aurora Hoodie,Apparel,3,59.99,24.0,yes
-O0479,2026-01-20,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
-O0480,2026-02-12,P011,Titanium Camp Mug,Accessories,2,49.0,22.0,no
-O0481,2025-12-30,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
-O0482,2026-01-15,P005,Everyday Backpack,Bags,1,74.0,31.0,no
-O0483,2025-12-31,P005,Everyday Backpack,Bags,1,74.0,31.0,no
-O0484,2026-02-18,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
-O0485,2026-02-13,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,no
-O0486,2025-12-23,P009,Commuter Laptop Sleeve,Bags,2,34.0,28.2,no
-O0487,2026-02-08,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
-O0488,2026-03-01,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
-O0489,2026-01-25,P005,Everyday Backpack,Bags,4,74.0,31.0,no
-O0490,2026-02-15,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
-O0491,2026-01-28,P005,Everyday Backpack,Bags,1,74.0,31.0,no
-O0492,2026-02-05,P004,Core Yoga Mat,Fitness,1,39.5,16.25,yes
-O0493,2026-01-15,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,yes
-O0494,2026-01-16,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
-O0495,2025-12-25,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
-O0496,2026-02-12,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
-O0497,2026-01-01,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
-O0498,2026-02-08,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
-O0499,2026-02-17,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
-O0500,2026-02-04,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
+O0001,2026-03-20,P005,Everyday Backpack,Bags,3,74.0,31.0,no
+O0002,2026-01-17,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
+O0003,2026-01-05,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0004,2026-02-11,P009,Commuter Laptop Sleeve,Bags,3,34.0,28.2,yes
+O0005,2026-02-19,P003,Trail Running Shoes,Footwear,1,119.0,58.0,yes
+O0006,2026-01-29,P005,Everyday Backpack,Bags,4,74.0,31.0,yes
+O0007,2026-03-15,P005,Everyday Backpack,Bags,2,74.0,31.0,no
+O0008,2026-03-15,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
+O0009,2025-12-31,P009,Commuter Laptop Sleeve,Bags,3,34.0,28.2,no
+O0010,2026-02-27,P005,Everyday Backpack,Bags,2,74.0,31.0,no
+O0011,2026-03-07,P005,Everyday Backpack,Bags,1,74.0,31.0,no
+O0012,2026-02-22,P010,Recovery Foam Roller Pro,Fitness,2,79.0,37.0,no
+O0013,2026-03-21,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0014,2026-01-04,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0015,2026-01-12,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0016,2026-03-15,P004,Core Yoga Mat,Fitness,1,39.5,16.25,no
+O0017,2026-01-13,P008,Flex Training Socks,Apparel,2,18.0,14.8,no
+O0018,2026-03-07,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
+O0019,2026-01-22,P003,Trail Running Shoes,Footwear,1,119.0,58.0,yes
+O0020,2026-01-10,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0021,2026-02-03,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
+O0022,2026-02-19,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
+O0023,2026-02-28,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
+O0024,2026-02-24,P008,Flex Training Socks,Apparel,2,18.0,14.8,yes
+O0025,2025-12-22,P002,Summit Water Bottle,Accessories,4,19.99,7.5,yes
+O0026,2026-01-27,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
+O0027,2026-03-16,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
+O0028,2026-02-18,P006,Wave Bluetooth Earbuds,Electronics,1,89.0,42.0,no
+O0029,2026-02-06,P006,Wave Bluetooth Earbuds,Electronics,3,89.0,42.0,no
+O0030,2026-01-13,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
+O0031,2026-01-13,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
+O0032,2026-01-13,P005,Everyday Backpack,Bags,5,74.0,31.0,no
+O0033,2026-02-11,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0034,2026-01-29,P009,Commuter Laptop Sleeve,Bags,5,34.0,28.2,no
+O0035,2026-01-20,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
+O0036,2026-02-12,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
+O0037,2026-02-15,P001,Aurora Hoodie,Apparel,3,59.99,24.0,yes
+O0038,2026-02-01,P007,Lite Running Cap,Accessories,5,25.0,21.25,no
+O0039,2026-01-03,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
+O0040,2026-03-03,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
+O0041,2026-02-19,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
+O0042,2025-12-31,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
+O0043,2026-01-29,P005,Everyday Backpack,Bags,1,74.0,31.0,yes
+O0044,2025-12-27,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0045,2026-01-27,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
+O0046,2026-02-10,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
+O0047,2026-02-18,P009,Commuter Laptop Sleeve,Bags,5,34.0,28.2,no
+O0048,2026-01-06,P005,Everyday Backpack,Bags,2,74.0,31.0,yes
+O0049,2026-01-29,P009,Commuter Laptop Sleeve,Bags,2,34.0,28.2,no
+O0050,2026-01-09,P003,Trail Running Shoes,Footwear,2,119.0,58.0,yes
+O0051,2026-01-22,P007,Lite Running Cap,Accessories,5,25.0,21.25,yes
+O0052,2026-03-01,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0053,2026-03-08,P007,Lite Running Cap,Accessories,5,25.0,21.25,no
+O0054,2026-02-22,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
+O0055,2026-01-21,P009,Commuter Laptop Sleeve,Bags,5,34.0,28.2,no
+O0056,2026-01-27,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
+O0057,2026-02-07,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
+O0058,2026-01-13,P005,Everyday Backpack,Bags,4,74.0,31.0,no
+O0059,2026-02-24,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
+O0060,2026-03-08,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
+O0061,2026-03-06,P006,Wave Bluetooth Earbuds,Electronics,1,89.0,42.0,no
+O0062,2026-03-20,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
+O0063,2025-12-31,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
+O0064,2026-01-20,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
+O0065,2026-02-22,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0066,2026-03-01,P004,Core Yoga Mat,Fitness,1,39.5,16.25,no
+O0067,2025-12-26,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,no
+O0068,2026-02-08,P007,Lite Running Cap,Accessories,4,25.0,21.25,yes
+O0069,2026-03-09,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0070,2026-02-27,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0071,2026-01-29,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0072,2026-01-05,P002,Summit Water Bottle,Accessories,2,19.99,7.5,yes
+O0073,2026-03-03,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,no
+O0074,2026-01-11,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,no
+O0075,2026-03-04,P005,Everyday Backpack,Bags,2,74.0,31.0,yes
+O0076,2026-01-05,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
+O0077,2026-01-31,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
+O0078,2026-02-05,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
+O0079,2026-02-26,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
+O0080,2026-03-18,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
+O0081,2026-03-13,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
+O0082,2026-02-12,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
+O0083,2026-01-13,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
+O0084,2026-02-22,P005,Everyday Backpack,Bags,4,74.0,31.0,no
+O0085,2026-01-19,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0086,2026-02-25,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0087,2026-01-31,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
+O0088,2026-02-10,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0089,2025-12-25,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,yes
+O0090,2026-01-23,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0091,2026-03-15,P007,Lite Running Cap,Accessories,5,25.0,21.25,no
+O0092,2026-03-11,P007,Lite Running Cap,Accessories,4,25.0,21.25,yes
+O0093,2026-03-12,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
+O0094,2026-01-10,P004,Core Yoga Mat,Fitness,1,39.5,16.25,no
+O0095,2026-01-30,P010,Recovery Foam Roller Pro,Fitness,5,79.0,37.0,no
+O0096,2026-03-05,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
+O0097,2026-03-17,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
+O0098,2026-03-02,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0099,2026-03-02,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0100,2026-02-26,P005,Everyday Backpack,Bags,1,74.0,31.0,yes
+O0101,2026-03-12,P008,Flex Training Socks,Apparel,5,18.0,14.8,no
+O0102,2026-01-18,P009,Commuter Laptop Sleeve,Bags,4,34.0,28.2,no
+O0103,2026-03-05,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
+O0104,2026-01-21,P005,Everyday Backpack,Bags,3,74.0,31.0,no
+O0105,2026-03-10,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
+O0106,2025-12-28,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
+O0107,2026-01-31,P009,Commuter Laptop Sleeve,Bags,1,34.0,28.2,no
+O0108,2026-01-25,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0109,2025-12-28,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0110,2026-02-25,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
+O0111,2026-01-31,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0112,2026-01-29,P008,Flex Training Socks,Apparel,1,18.0,14.8,no
+O0113,2026-02-08,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0114,2026-02-16,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
+O0115,2026-03-22,P009,Commuter Laptop Sleeve,Bags,5,34.0,28.2,no
+O0116,2026-02-06,P006,Wave Bluetooth Earbuds,Electronics,2,89.0,42.0,no
+O0117,2025-12-28,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0118,2026-03-03,P005,Everyday Backpack,Bags,3,74.0,31.0,no
+O0119,2026-03-11,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,yes
+O0120,2026-01-04,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
+O0121,2026-03-11,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0122,2026-03-10,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
+O0123,2026-02-23,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
+O0124,2026-02-26,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0125,2026-02-08,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
+O0126,2026-01-01,P005,Everyday Backpack,Bags,3,74.0,31.0,no
+O0127,2026-03-08,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
+O0128,2026-03-09,P002,Summit Water Bottle,Accessories,4,19.99,7.5,yes
+O0129,2026-03-06,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0130,2026-01-17,P005,Everyday Backpack,Bags,3,74.0,31.0,no
+O0131,2026-02-04,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
+O0132,2026-02-10,P004,Core Yoga Mat,Fitness,4,39.5,16.25,yes
+O0133,2026-01-25,P003,Trail Running Shoes,Footwear,2,119.0,58.0,yes
+O0134,2026-01-02,P005,Everyday Backpack,Bags,5,74.0,31.0,no
+O0135,2026-03-09,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
+O0136,2026-02-21,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0137,2026-02-20,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
+O0138,2026-01-06,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
+O0139,2026-03-10,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0140,2026-01-02,P004,Core Yoga Mat,Fitness,1,39.5,16.25,no
+O0141,2026-03-03,P005,Everyday Backpack,Bags,3,74.0,31.0,no
+O0142,2026-03-21,P009,Commuter Laptop Sleeve,Bags,1,34.0,28.2,no
+O0143,2026-01-05,P009,Commuter Laptop Sleeve,Bags,3,34.0,28.2,no
+O0144,2025-12-25,P008,Flex Training Socks,Apparel,1,18.0,14.8,no
+O0145,2026-03-15,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0146,2026-03-20,P005,Everyday Backpack,Bags,2,74.0,31.0,no
+O0147,2026-02-13,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
+O0148,2026-03-14,P008,Flex Training Socks,Apparel,2,18.0,14.8,no
+O0149,2026-01-12,P004,Core Yoga Mat,Fitness,1,39.5,16.25,no
+O0150,2026-03-12,P009,Commuter Laptop Sleeve,Bags,1,34.0,28.2,yes
+O0151,2026-02-13,P009,Commuter Laptop Sleeve,Bags,4,34.0,28.2,no
+O0152,2026-03-17,P004,Core Yoga Mat,Fitness,2,39.5,16.25,yes
+O0153,2025-12-22,P009,Commuter Laptop Sleeve,Bags,4,34.0,28.2,no
+O0154,2026-02-23,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0155,2026-02-28,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
+O0156,2026-01-25,P008,Flex Training Socks,Apparel,3,18.0,14.8,no
+O0157,2026-02-14,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,yes
+O0158,2026-02-15,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
+O0159,2026-02-13,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0160,2026-03-03,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0161,2026-01-21,P004,Core Yoga Mat,Fitness,5,39.5,16.25,yes
+O0162,2026-02-26,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0163,2026-02-13,P008,Flex Training Socks,Apparel,3,18.0,14.8,no
+O0164,2026-03-04,P005,Everyday Backpack,Bags,3,74.0,31.0,no
+O0165,2026-03-20,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
+O0166,2026-02-06,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0167,2026-02-12,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
+O0168,2026-02-11,P003,Trail Running Shoes,Footwear,2,119.0,58.0,yes
+O0169,2026-02-17,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
+O0170,2026-03-20,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0171,2026-01-09,P005,Everyday Backpack,Bags,5,74.0,31.0,no
+O0172,2026-01-17,P008,Flex Training Socks,Apparel,4,18.0,14.8,no
+O0173,2026-03-10,P003,Trail Running Shoes,Footwear,2,119.0,58.0,yes
+O0174,2026-03-10,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
+O0175,2026-02-26,P001,Aurora Hoodie,Apparel,1,59.99,24.0,yes
+O0176,2026-01-22,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,no
+O0177,2026-02-05,P008,Flex Training Socks,Apparel,1,18.0,14.8,no
+O0178,2026-03-10,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0179,2026-01-01,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
+O0180,2025-12-22,P001,Aurora Hoodie,Apparel,4,59.99,24.0,yes
+O0181,2026-01-24,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
+O0182,2026-02-11,P004,Core Yoga Mat,Fitness,5,39.5,16.25,yes
+O0183,2026-02-13,P008,Flex Training Socks,Apparel,3,18.0,14.8,no
+O0184,2026-03-09,P005,Everyday Backpack,Bags,4,74.0,31.0,yes
+O0185,2026-02-15,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
+O0186,2026-03-22,P008,Flex Training Socks,Apparel,3,18.0,14.8,yes
+O0187,2026-01-29,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
+O0188,2026-02-17,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
+O0189,2026-03-09,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
+O0190,2026-03-20,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
+O0191,2026-01-06,P007,Lite Running Cap,Accessories,1,25.0,21.25,yes
+O0192,2026-02-16,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
+O0193,2026-03-19,P008,Flex Training Socks,Apparel,5,18.0,14.8,no
+O0194,2025-12-30,P005,Everyday Backpack,Bags,2,74.0,31.0,yes
+O0195,2026-01-23,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
+O0196,2026-03-06,P009,Commuter Laptop Sleeve,Bags,2,34.0,28.2,no
+O0197,2026-02-13,P002,Summit Water Bottle,Accessories,2,19.99,7.5,yes
+O0198,2026-03-10,P001,Aurora Hoodie,Apparel,4,59.99,24.0,yes
+O0199,2026-03-22,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0200,2026-03-09,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
+O0201,2026-01-12,P005,Everyday Backpack,Bags,5,74.0,31.0,no
+O0202,2026-03-22,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
+O0203,2026-02-15,P009,Commuter Laptop Sleeve,Bags,1,34.0,28.2,no
+O0204,2026-03-06,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
+O0205,2026-03-20,P009,Commuter Laptop Sleeve,Bags,3,34.0,28.2,yes
+O0206,2026-01-19,P008,Flex Training Socks,Apparel,1,18.0,14.8,no
+O0207,2026-01-01,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
+O0208,2026-03-20,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
+O0209,2026-01-26,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
+O0210,2026-03-02,P008,Flex Training Socks,Apparel,1,18.0,14.8,yes
+O0211,2026-01-29,P008,Flex Training Socks,Apparel,5,18.0,14.8,no
+O0212,2026-01-15,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0213,2026-01-16,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,no
+O0214,2026-03-16,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
+O0215,2026-02-27,P001,Aurora Hoodie,Apparel,5,59.99,24.0,yes
+O0216,2026-01-03,P004,Core Yoga Mat,Fitness,3,39.5,16.25,yes
+O0217,2026-01-20,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
+O0218,2026-03-10,P006,Wave Bluetooth Earbuds,Electronics,2,89.0,42.0,no
+O0219,2026-02-10,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
+O0220,2026-01-01,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
+O0221,2026-01-18,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
+O0222,2026-02-14,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
+O0223,2026-03-18,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
+O0224,2026-01-04,P005,Everyday Backpack,Bags,3,74.0,31.0,no
+O0225,2026-02-22,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
+O0226,2026-02-23,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
+O0227,2025-12-25,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0228,2026-01-03,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0229,2026-03-06,P001,Aurora Hoodie,Apparel,1,59.99,24.0,yes
+O0230,2026-01-09,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
+O0231,2026-01-18,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
+O0232,2026-02-23,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
+O0233,2026-03-22,P005,Everyday Backpack,Bags,2,74.0,31.0,yes
+O0234,2026-02-28,P007,Lite Running Cap,Accessories,2,25.0,21.25,no
+O0235,2026-02-22,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0236,2026-01-09,P009,Commuter Laptop Sleeve,Bags,2,34.0,28.2,no
+O0237,2025-12-24,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
+O0238,2026-03-02,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,no
+O0239,2026-02-09,P009,Commuter Laptop Sleeve,Bags,4,34.0,28.2,no
+O0240,2026-01-12,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
+O0241,2026-01-14,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
+O0242,2026-02-01,P009,Commuter Laptop Sleeve,Bags,3,34.0,28.2,no
+O0243,2026-02-24,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
+O0244,2026-02-11,P009,Commuter Laptop Sleeve,Bags,5,34.0,28.2,no
+O0245,2026-02-11,P006,Wave Bluetooth Earbuds,Electronics,3,89.0,42.0,no
+O0246,2026-01-01,P002,Summit Water Bottle,Accessories,1,19.99,7.5,yes
+O0247,2026-02-26,P008,Flex Training Socks,Apparel,4,18.0,14.8,no
+O0248,2026-03-05,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
+O0249,2026-02-24,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
+O0250,2026-01-16,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0251,2026-01-20,P006,Wave Bluetooth Earbuds,Electronics,2,89.0,42.0,no
+O0252,2026-03-11,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
+O0253,2026-01-13,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,no
+O0254,2026-02-24,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0255,2026-01-27,P009,Commuter Laptop Sleeve,Bags,4,34.0,28.2,no
+O0256,2026-02-12,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
+O0257,2026-03-22,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
+O0258,2026-01-04,P007,Lite Running Cap,Accessories,5,25.0,21.25,no
+O0259,2026-03-21,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
+O0260,2026-02-07,P002,Summit Water Bottle,Accessories,4,19.99,7.5,yes
+O0261,2026-03-18,P009,Commuter Laptop Sleeve,Bags,4,34.0,28.2,no
+O0262,2025-12-25,P009,Commuter Laptop Sleeve,Bags,2,34.0,28.2,no
+O0263,2026-02-26,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
+O0264,2026-01-08,P008,Flex Training Socks,Apparel,2,18.0,14.8,no
+O0265,2026-01-28,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
+O0266,2026-02-07,P004,Core Yoga Mat,Fitness,2,39.5,16.25,no
+O0267,2026-01-13,P009,Commuter Laptop Sleeve,Bags,1,34.0,28.2,no
+O0268,2026-01-08,P004,Core Yoga Mat,Fitness,2,39.5,16.25,no
+O0269,2026-03-04,P008,Flex Training Socks,Apparel,2,18.0,14.8,no
+O0270,2026-01-11,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,no
+O0271,2026-02-15,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
+O0272,2025-12-27,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
+O0273,2026-01-25,P009,Commuter Laptop Sleeve,Bags,3,34.0,28.2,no
+O0274,2026-01-27,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0275,2026-02-23,P007,Lite Running Cap,Accessories,5,25.0,21.25,no
+O0276,2026-03-16,P006,Wave Bluetooth Earbuds,Electronics,3,89.0,42.0,no
+O0277,2026-01-08,P009,Commuter Laptop Sleeve,Bags,1,34.0,28.2,no
+O0278,2025-12-28,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0279,2026-01-20,P008,Flex Training Socks,Apparel,4,18.0,14.8,no
+O0280,2025-12-29,P001,Aurora Hoodie,Apparel,5,59.99,24.0,yes
+O0281,2026-03-03,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
+O0282,2026-02-02,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0283,2026-01-23,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0284,2026-02-28,P004,Core Yoga Mat,Fitness,2,39.5,16.25,yes
+O0285,2026-01-19,P005,Everyday Backpack,Bags,2,74.0,31.0,no
+O0286,2026-03-11,P004,Core Yoga Mat,Fitness,2,39.5,16.25,no
+O0287,2025-12-23,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
+O0288,2026-03-07,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
+O0289,2026-02-12,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0290,2026-03-06,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
+O0291,2026-01-31,P009,Commuter Laptop Sleeve,Bags,4,34.0,28.2,no
+O0292,2025-12-25,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
+O0293,2026-01-08,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
+O0294,2026-02-09,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0295,2026-01-04,P004,Core Yoga Mat,Fitness,1,39.5,16.25,no
+O0296,2026-03-01,P004,Core Yoga Mat,Fitness,1,39.5,16.25,yes
+O0297,2026-01-09,P009,Commuter Laptop Sleeve,Bags,1,34.0,28.2,no
+O0298,2025-12-26,P007,Lite Running Cap,Accessories,2,25.0,21.25,yes
+O0299,2026-01-01,P005,Everyday Backpack,Bags,4,74.0,31.0,yes
+O0300,2026-01-11,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
+O0301,2026-01-19,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
+O0302,2025-12-26,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
+O0303,2026-02-08,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
+O0304,2026-02-26,P007,Lite Running Cap,Accessories,5,25.0,21.25,no
+O0305,2026-03-04,P009,Commuter Laptop Sleeve,Bags,2,34.0,28.2,no
+O0306,2026-02-11,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,no
+O0307,2026-03-18,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
+O0308,2026-02-03,P005,Everyday Backpack,Bags,5,74.0,31.0,no
+O0309,2026-01-30,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
+O0310,2026-02-04,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
+O0311,2026-01-10,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
+O0312,2026-02-22,P004,Core Yoga Mat,Fitness,2,39.5,16.25,no
+O0313,2026-03-19,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0314,2026-03-08,P007,Lite Running Cap,Accessories,5,25.0,21.25,no
+O0315,2026-02-02,P003,Trail Running Shoes,Footwear,5,119.0,58.0,yes
+O0316,2026-02-16,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
+O0317,2026-03-17,P005,Everyday Backpack,Bags,1,74.0,31.0,no
+O0318,2026-03-16,P007,Lite Running Cap,Accessories,5,25.0,21.25,no
+O0319,2026-02-16,P005,Everyday Backpack,Bags,3,74.0,31.0,no
+O0320,2026-03-08,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
+O0321,2026-02-05,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0322,2026-03-04,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
+O0323,2026-02-28,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
+O0324,2025-12-27,P008,Flex Training Socks,Apparel,3,18.0,14.8,no
+O0325,2026-01-23,P005,Everyday Backpack,Bags,4,74.0,31.0,no
+O0326,2026-01-22,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
+O0327,2026-02-24,P006,Wave Bluetooth Earbuds,Electronics,2,89.0,42.0,no
+O0328,2026-02-18,P008,Flex Training Socks,Apparel,4,18.0,14.8,no
+O0329,2025-12-22,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0330,2026-02-03,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
+O0331,2026-01-08,P004,Core Yoga Mat,Fitness,4,39.5,16.25,no
+O0332,2026-01-24,P002,Summit Water Bottle,Accessories,1,19.99,7.5,yes
+O0333,2026-02-03,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,yes
+O0334,2026-03-05,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0335,2026-02-12,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
+O0336,2026-01-12,P008,Flex Training Socks,Apparel,2,18.0,14.8,no
+O0337,2026-02-18,P004,Core Yoga Mat,Fitness,1,39.5,16.25,yes
+O0338,2026-02-13,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
+O0339,2026-03-03,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
+O0340,2026-01-23,P005,Everyday Backpack,Bags,1,74.0,31.0,no
+O0341,2026-01-20,P008,Flex Training Socks,Apparel,3,18.0,14.8,yes
+O0342,2025-12-24,P008,Flex Training Socks,Apparel,3,18.0,14.8,no
+O0343,2025-12-27,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
+O0344,2025-12-25,P005,Everyday Backpack,Bags,4,74.0,31.0,no
+O0345,2026-02-03,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
+O0346,2026-01-18,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
+O0347,2026-02-18,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0348,2026-02-23,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0349,2026-03-12,P008,Flex Training Socks,Apparel,2,18.0,14.8,no
+O0350,2026-03-11,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
+O0351,2026-01-24,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
+O0352,2026-03-06,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
+O0353,2026-03-15,P006,Wave Bluetooth Earbuds,Electronics,2,89.0,42.0,no
+O0354,2026-01-01,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0355,2026-03-15,P001,Aurora Hoodie,Apparel,3,59.99,24.0,yes
+O0356,2026-01-01,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
+O0357,2026-01-23,P005,Everyday Backpack,Bags,2,74.0,31.0,no
+O0358,2026-01-07,P005,Everyday Backpack,Bags,1,74.0,31.0,no
+O0359,2026-02-19,P004,Core Yoga Mat,Fitness,2,39.5,16.25,no
+O0360,2026-03-09,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
+O0361,2026-01-25,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
+O0362,2026-01-18,P008,Flex Training Socks,Apparel,1,18.0,14.8,no
+O0363,2026-02-05,P008,Flex Training Socks,Apparel,1,18.0,14.8,no
+O0364,2026-03-13,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
+O0365,2026-03-19,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0366,2026-02-08,P006,Wave Bluetooth Earbuds,Electronics,3,89.0,42.0,no
+O0367,2025-12-24,P008,Flex Training Socks,Apparel,5,18.0,14.8,no
+O0368,2026-01-23,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
+O0369,2026-03-21,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0370,2026-02-28,P010,Recovery Foam Roller Pro,Fitness,3,79.0,37.0,no
+O0371,2026-02-08,P009,Commuter Laptop Sleeve,Bags,3,34.0,28.2,no
+O0372,2026-02-28,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
+O0373,2026-02-18,P003,Trail Running Shoes,Footwear,1,119.0,58.0,yes
+O0374,2026-03-12,P009,Commuter Laptop Sleeve,Bags,4,34.0,28.2,no
+O0375,2026-03-10,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,yes
+O0376,2026-02-09,P008,Flex Training Socks,Apparel,2,18.0,14.8,no
+O0377,2026-03-15,P005,Everyday Backpack,Bags,3,74.0,31.0,no
+O0378,2026-01-24,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
+O0379,2026-02-04,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
+O0380,2026-02-12,P004,Core Yoga Mat,Fitness,3,39.5,16.25,no
+O0381,2026-02-15,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
+O0382,2026-03-14,P005,Everyday Backpack,Bags,5,74.0,31.0,no
+O0383,2026-03-05,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0384,2026-02-16,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
+O0385,2026-01-19,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0386,2026-02-06,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
+O0387,2026-03-17,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
+O0388,2026-03-17,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
+O0389,2026-03-18,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
+O0390,2026-03-13,P005,Everyday Backpack,Bags,2,74.0,31.0,no
+O0391,2026-01-09,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0392,2026-01-16,P005,Everyday Backpack,Bags,3,74.0,31.0,no
+O0393,2026-03-11,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
+O0394,2026-03-12,P005,Everyday Backpack,Bags,4,74.0,31.0,no
+O0395,2026-02-08,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
+O0396,2026-03-15,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
+O0397,2026-01-17,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
+O0398,2026-01-17,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0399,2025-12-22,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0400,2026-03-18,P006,Wave Bluetooth Earbuds,Electronics,4,89.0,42.0,no
+O0401,2026-02-19,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
+O0402,2026-01-23,P009,Commuter Laptop Sleeve,Bags,1,34.0,28.2,no
+O0403,2026-03-05,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
+O0404,2026-03-14,P008,Flex Training Socks,Apparel,2,18.0,14.8,yes
+O0405,2026-02-27,P004,Core Yoga Mat,Fitness,5,39.5,16.25,no
+O0406,2026-02-11,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,no
+O0407,2026-02-10,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
+O0408,2026-02-02,P009,Commuter Laptop Sleeve,Bags,1,34.0,28.2,no
+O0409,2026-02-24,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0410,2026-01-24,P002,Summit Water Bottle,Accessories,4,19.99,7.5,no
+O0411,2026-01-31,P009,Commuter Laptop Sleeve,Bags,4,34.0,28.2,no
+O0412,2026-01-03,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0413,2026-02-06,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0414,2026-02-12,P003,Trail Running Shoes,Footwear,3,119.0,58.0,yes
+O0415,2026-02-22,P007,Lite Running Cap,Accessories,2,25.0,21.25,no
+O0416,2026-02-25,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
+O0417,2025-12-29,P008,Flex Training Socks,Apparel,5,18.0,14.8,yes
+O0418,2026-03-05,P005,Everyday Backpack,Bags,5,74.0,31.0,yes
+O0419,2026-01-11,P008,Flex Training Socks,Apparel,4,18.0,14.8,no
+O0420,2026-03-01,P007,Lite Running Cap,Accessories,5,25.0,21.25,no
+O0421,2026-01-10,P004,Core Yoga Mat,Fitness,1,39.5,16.25,no
+O0422,2026-02-26,P008,Flex Training Socks,Apparel,1,18.0,14.8,no
+O0423,2026-02-02,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0424,2026-01-20,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
+O0425,2025-12-29,P006,Wave Bluetooth Earbuds,Electronics,3,89.0,42.0,no
+O0426,2026-02-03,P006,Wave Bluetooth Earbuds,Electronics,3,89.0,42.0,no
+O0427,2026-01-25,P009,Commuter Laptop Sleeve,Bags,5,34.0,28.2,no
+O0428,2026-01-06,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
+O0429,2026-03-22,P005,Everyday Backpack,Bags,1,74.0,31.0,no
+O0430,2025-12-22,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0431,2026-01-25,P005,Everyday Backpack,Bags,2,74.0,31.0,no
+O0432,2025-12-29,P004,Core Yoga Mat,Fitness,1,39.5,16.25,no
+O0433,2025-12-30,P005,Everyday Backpack,Bags,1,74.0,31.0,no
+O0434,2026-02-16,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0435,2026-01-11,P001,Aurora Hoodie,Apparel,1,59.99,24.0,yes
+O0436,2026-02-17,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
+O0437,2026-01-22,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
+O0438,2026-03-09,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
+O0439,2026-03-11,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
+O0440,2026-01-13,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
+O0441,2026-02-12,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
+O0442,2026-03-11,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
+O0443,2026-02-17,P005,Everyday Backpack,Bags,1,74.0,31.0,no
+O0444,2026-02-10,P006,Wave Bluetooth Earbuds,Electronics,3,89.0,42.0,no
+O0445,2026-02-14,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
+O0446,2026-02-12,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
+O0447,2026-01-20,P006,Wave Bluetooth Earbuds,Electronics,5,89.0,42.0,yes
+O0448,2026-01-07,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
+O0449,2026-01-14,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
+O0450,2026-01-02,P008,Flex Training Socks,Apparel,4,18.0,14.8,no
+O0451,2026-03-05,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
+O0452,2026-02-19,P003,Trail Running Shoes,Footwear,5,119.0,58.0,no
+O0453,2026-02-13,P009,Commuter Laptop Sleeve,Bags,1,34.0,28.2,no
+O0454,2026-03-02,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
+O0455,2026-03-03,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
+O0456,2026-01-21,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0457,2026-01-14,P004,Core Yoga Mat,Fitness,1,39.5,16.25,no
+O0458,2026-03-14,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
+O0459,2026-03-12,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0460,2025-12-27,P004,Core Yoga Mat,Fitness,2,39.5,16.25,no
+O0461,2026-03-02,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0462,2026-02-22,P001,Aurora Hoodie,Apparel,2,59.99,24.0,no
+O0463,2026-03-21,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0464,2026-02-23,P001,Aurora Hoodie,Apparel,1,59.99,24.0,yes
+O0465,2026-02-12,P002,Summit Water Bottle,Accessories,2,19.99,7.5,no
+O0466,2026-03-04,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
+O0467,2026-02-08,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
+O0468,2026-02-20,P005,Everyday Backpack,Bags,5,74.0,31.0,yes
+O0469,2025-12-27,P001,Aurora Hoodie,Apparel,3,59.99,24.0,no
+O0470,2026-01-13,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
+O0471,2026-02-19,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
+O0472,2026-01-19,P006,Wave Bluetooth Earbuds,Electronics,1,89.0,42.0,no
+O0473,2026-02-07,P005,Everyday Backpack,Bags,3,74.0,31.0,no
+O0474,2026-03-10,P005,Everyday Backpack,Bags,1,74.0,31.0,no
+O0475,2026-03-15,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0476,2026-03-05,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0477,2026-03-17,P001,Aurora Hoodie,Apparel,1,59.99,24.0,no
+O0478,2026-02-03,P002,Summit Water Bottle,Accessories,3,19.99,7.5,no
+O0479,2026-01-29,P003,Trail Running Shoes,Footwear,3,119.0,58.0,no
+O0480,2026-02-21,P003,Trail Running Shoes,Footwear,1,119.0,58.0,no
+O0481,2026-02-06,P006,Wave Bluetooth Earbuds,Electronics,3,89.0,42.0,no
+O0482,2026-01-13,P008,Flex Training Socks,Apparel,4,18.0,14.8,no
+O0483,2026-03-18,P002,Summit Water Bottle,Accessories,1,19.99,7.5,no
+O0484,2026-01-09,P001,Aurora Hoodie,Apparel,5,59.99,24.0,no
+O0485,2026-03-07,P007,Lite Running Cap,Accessories,1,25.0,21.25,no
+O0486,2026-01-24,P003,Trail Running Shoes,Footwear,2,119.0,58.0,no
+O0487,2025-12-22,P007,Lite Running Cap,Accessories,3,25.0,21.25,no
+O0488,2026-02-12,P009,Commuter Laptop Sleeve,Bags,2,34.0,28.2,no
+O0489,2026-01-21,P008,Flex Training Socks,Apparel,2,18.0,14.8,no
+O0490,2026-01-17,P006,Wave Bluetooth Earbuds,Electronics,1,89.0,42.0,no
+O0491,2026-01-01,P009,Commuter Laptop Sleeve,Bags,3,34.0,28.2,no
+O0492,2026-03-04,P005,Everyday Backpack,Bags,1,74.0,31.0,no
+O0493,2025-12-29,P002,Summit Water Bottle,Accessories,3,19.99,7.5,yes
+O0494,2026-03-13,P007,Lite Running Cap,Accessories,4,25.0,21.25,no
+O0495,2026-02-11,P006,Wave Bluetooth Earbuds,Electronics,3,89.0,42.0,no
+O0496,2026-03-13,P001,Aurora Hoodie,Apparel,4,59.99,24.0,no
+O0497,2026-03-08,P005,Everyday Backpack,Bags,5,74.0,31.0,no
+O0498,2026-01-24,P002,Summit Water Bottle,Accessories,5,19.99,7.5,no
+O0499,2026-03-22,P002,Summit Water Bottle,Accessories,3,19.99,7.5,yes
+O0500,2026-02-19,P003,Trail Running Shoes,Footwear,4,119.0,58.0,no
